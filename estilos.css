@@ -1,0 +1,66 @@
+/* Contenedor del formulario */
+#form-container {
+    width: 400px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #f0f4ff;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* Campos del formulario */
+.campo {
+    margin-bottom: 15px;
+}
+
+/* Texto labels */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Inputs y textarea */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #9aa0ac;
+    border-radius: 6px;
+    font-size: 14px;
+    background: #ffffff;
+}
+
+/* Opciones checkbox */
+.opciones label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: normal;
+}
+
+/* Botón */
+#btn-enviar {
+    width: 100%;
+    padding: 12px;
+    background: #3a6bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#btn-enviar:hover {
+    background: #2d54c9;
+}

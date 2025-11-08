@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de la Persona Usuaria</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <div id="form-container">
+
+        <h1>Registro de la persona Usuaria</h1>
+
+        <form action="#" method="post">
+
+            <!-- Nombre -->
+            <div class="campo">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre">
+            </div>
+
+            <!-- Apellido -->
+            <div class="campo">
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" name="apellido" placeholder="Ingresa tu apellido">
+            </div>
+
+            <!-- Correo -->
+            <div class="campo">
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="usuario@mail.com">
+            </div>
+
+            <!-- Contraseña -->
+            <div class="campo">
+                <label for="password">Contraseña:</label>
+                <input type="password" id="password" name="password" placeholder="*******">
+            </div>
+
+            <!-- Descripción -->
+            <div class="campo">
+                <label for="descripcion">Descripción personal:</label>
+                <textarea id="descripcion" name="descripcion" rows="4" cols="40" placeholder="Escribe algo sobre ti..."></textarea>
+            </div>
+
+            <!-- Intereses -->
+            <div class="campo">
+                <label>Intereses:</label>
+
+                <div class="opciones">
+                    <label><input type="checkbox" name="intereses" value="Tecnología"> Tecnología</label>
+                    <label><input type="checkbox" name="intereses" value="Arte"> Arte</label>
+                    <label><input type="checkbox" name="intereses" value="Deporte"> Deporte</label>
+                </div>
+            </div>
+
+            <!-- Botón -->
+            <div class="campo">
+                <input type="submit" value="Registrarse" id="btn-enviar">
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>
